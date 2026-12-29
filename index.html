@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ansiaa | Vision SW · Image Processing Portfolio</title>
-  <meta name="description" content="MFC/C++ 기반 비전 검사 소프트웨어 경험과 Python/OpenCV 기반 Vision AI 프로젝트를 정리한 포트폴리오" />
+  <meta name="description" content="C++/MFC와 C#/WPF 기반 머신비전 검사 SW 개발 경력과 Python/OpenCV 기반 AI 비전 검사 프로젝트를 정리한 포트폴리오" />
   <link rel="stylesheet" href="styles.css" />
   <style>
     .hero-title {
@@ -250,6 +250,32 @@
       margin: 0;
       line-height: 1.7;
     }
+    .project-card.card-wide {
+      grid-column: span 2;
+    }
+    .skill-table table {
+      min-width: 0;
+    }
+    .skill-table th[scope="row"] {
+      width: 32%;
+    }
+    @media (max-width: 1180px) {
+      .page-shell {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .content {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .skill-table td {
+        overflow-wrap: anywhere;
+      }
+      .project-card.card-wide {
+        grid-column: auto;
+      }
+      .project-grid.project-grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
     @media (max-width: 1100px) {
       .media-grid,
       .media-grid.media-grid-4,
@@ -283,7 +309,7 @@
         </div>
         <nav class="side-nav">
           <a href="#experience">Experience</a>
-          <a href="#strengths">Strengths</a>
+          <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
         </nav>
 
@@ -292,11 +318,13 @@
           <div class="tag-list">
             <span>C#</span>
             <span>WPF</span>
+            <span>MVVM</span>
             <span>MFC</span>
             <span>C++</span>
             <span>Vision SW</span>
             <span>HALCON</span>
             <span>OpenCV</span>
+            <span>OpenGL</span>
             <span>Python</span>
             <span>FastAPI</span>
             <span>AI</span>
@@ -310,47 +338,64 @@
       <section class="section-block" id="experience">
         <div class="section-header">
           <p class="eyebrow">Experience Summary</p>
-          <h2>경험 요약</h2>
+          <h2>경력 요약</h2>
         </div>
+        <p class="detail-copy" style="margin-top: 18px;">
+          <strong>머신비전 검사 SW 개발자 | 총 경력 2년 11개월 (2026.12 기준)</strong><br />
+          머신비전 검사 SW의 화면과 기능을 C++/MFC와 C#/WPF로 개발해 왔습니다. 디스플레이 검사 프로그램의 운영 화면 개발과 판정 데이터 분석으로 시작해,
+          현재는 OCT Viewer와 Vision Toolkit을 개발하고 외주 3D 뷰어 엔진의 내재화를 맡고 있습니다.
+        </p>
         <div class="experience-list">
           <article>
-            <h3>카이스 · 2026.05 ~ 현재 | C# WPF 기반 OCT 검사 Viewer 개발</h3>
-            <p>OCT 검사 영상을 확인·판단하는 Viewer를 사내 자체 개발하며 UI 설계·구현과 프로그램 전반의 예외 처리를 전담하고, Git으로 형상관리하고 있습니다. 외주 개발 3D Viewer의 코드 리뷰와 기술 조사·문서 작성도 함께 맡고 있습니다.</p>
+            <h3>카이스 (KAIS) · 2026.05 ~ 재직 중 | 개발1팀 연구원</h3>
+            <p>사내 비전 검사 SW인 OCT Viewer와 Vision Toolkit의 UI 기획·디자인·기능 구현·예외 처리를 맡고 있습니다. 외주 개발한 3D 뷰어 엔진을 사내에서 유지보수할 수 있도록 분석·개선하고 있으며, AI 담당자와 함께 비전 검사에 AI 검사를 접목하는 작업도 준비하고 있습니다.</p>
           </article>
           <article>
-            <h3>스카이비전 · 2023.08 ~ 2025.10 | MFC/C++ 기반 머신비전 검사 UI 개발 및 유지보수</h3>
-            <p>검사 결과 확인 화면, 이미지 뷰어, 파일 조회 기능 등 운영자가 실제로 사용하는 기능을 구현하고 개선했습니다.</p>
+            <h3>㈜스카이비전 · 2023.08 ~ 2025.10 (2년 3개월) | 개발팀 사원</h3>
+            <p>MFC/C++ 기반 디스플레이 머신비전 검사 SW의 운영 화면을 개발·유지보수했습니다. 검사 알고리즘의 출력 결과와 판정 데이터를 분석해 판정 기준 검토를 지원했고, 베트남 고객사 현장에서 SW 지원도 수행했습니다 (2023.11.20 ~ 12.02).</p>
           </article>
           <article>
-            <h3>판정 결과 비교, 오검출·미검출 분석, 기준 검토 지원</h3>
-            <p>조건 변경 전후 결과를 비교하고, 양품·불량 이미지를 기반으로 FP/FN 사례를 정리해 판정 기준 검토와 내부 공유를 지원했습니다.</p>
-          </article>
-          <article>
-            <h3>결과 데이터 정리 자동화와 문서화</h3>
-            <p>Excel VBA를 활용해 반복적인 결과 비교·정리 업무를 자동화했고, 결과 해석과 대응을 위한 문서화 작업도 함께 수행했습니다.</p>
+            <h3>개인 프로젝트 · 2025.11 ~ 2026.03 | 서버-클라이언트 연동 AI 비전 검사 시스템</h3>
+            <p>전처리 비교, 운영 임계값 설정, FastAPI 추론 서버, MFC/C++ 클라이언트 연동까지 비전 검사 시스템의 전체 흐름을 혼자 설계·구현했습니다.</p>
           </article>
         </div>
       </section>
 
 
-      <section class="section-block" id="strengths">
+      <section class="section-block" id="skills">
         <div class="section-header">
-          <p class="eyebrow">Strengths</p>
-          <h2>강점</h2>
+          <p class="eyebrow">Skills</p>
+          <h2>핵심 역량</h2>
         </div>
         <div class="strength-grid">
           <article>
-            <h3>세심한 관찰력</h3>
-            <p>작은 차이와 미묘한 변화도 놓치지 않으려 하고, 겉으로 보이는 결과보다 원인과 흐름까지 함께 보려는 편입니다.</p>
+            <h3>검사 SW GUI 개발</h3>
+            <p>MFC와 WPF를 모두 사용해 이미지 뷰어, 결과 확인 화면, 검사 툴 화면을 기획부터 구현까지 수행했습니다.</p>
           </article>
           <article>
-            <h3>끝까지 점검하는 책임감</h3>
-            <p>맡은 일은 단순히 처리하는 데서 끝내지 않고, 실제로 안정적으로 운영될 수 있는 수준까지 확인하려고 합니다.</p>
+            <h3>코드 분석과 안정화</h3>
+            <p>약 2만 줄 규모의 외주 3D 엔진을 분석하고 렌더링 오류와 스레드 동시 접근 문제를 수정했습니다.</p>
           </article>
           <article>
-            <h3>원인과 흐름을 보는 분석 태도</h3>
-            <p>수치만 보는 것이 아니라 이미지, 기준 변경 전후 차이, FP/FN 패턴까지 함께 보며 다시 활용할 수 있게 정리합니다.</p>
+            <h3>영상처리와 판정 분석</h3>
+            <p>HALCON·OpenCV 기반 전처리 비교, 오검출·미검출 유형 분석, 판정 조건 변경 전후 비교를 수행했습니다.</p>
           </article>
+          <article>
+            <h3>AI 검사 연동</h3>
+            <p>추론 서버와 C++ 클라이언트를 연동하고 임계값을 조정해 pcb4 Recall을 0.75에서 0.90으로 개선했습니다.</p>
+          </article>
+        </div>
+        <div class="table-wrap skill-table">
+          <table>
+            <thead><tr><th>구분</th><th>보유 기술</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">언어</th><td>C++, C#, Python, Excel VBA</td></tr>
+              <tr><th scope="row">GUI·프레임워크</th><td>MFC, WPF, WinForms, MVVM(CommunityToolkit.Mvvm), .NET Framework</td></tr>
+              <tr><th scope="row">영상처리·그래픽</th><td>OpenCV, HALCON, OpenGL</td></tr>
+              <tr><th scope="row">AI·서버</th><td>FastAPI 추론 서버, 임계값 최적화, 드리프트 감지 기준 설계</td></tr>
+              <tr><th scope="row">도구</th><td>Visual Studio, Git</td></tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
@@ -364,25 +409,39 @@
         </div>
 
         <div class="project-grid project-grid-3">
-          <button class="project-card active" data-project="vision-inspection">
-            <span class="project-type">MAIN PROJECT</span>
-            <strong>Production Vision Inspection</strong>
-            <p>ROI 전처리부터 운영 임계값, API, MFC 데모까지 연결한 운영형 비전 검사 포트폴리오</p>
-            <span class="project-stack">Python · OpenCV · FastAPI · MFC/C++</span>
+          <button class="project-card card-wide active" data-project="vision-inspection">
+            <span class="project-type">PERSONAL PROJECT</span>
+            <strong>서버-클라이언트 연동 AI 비전 검사 시스템</strong>
+            <p>ROI 전처리부터 운영 임계값, FastAPI 추론 서버, MFC 클라이언트 연동까지 혼자 구현한 비전 검사 시스템</p>
+            <span class="project-stack">Python · OpenCV · FastAPI · C++ · MFC</span>
+          </button>
+
+          <button class="project-card" data-project="viewer-3d">
+            <span class="project-type">CURRENT WORK · 카이스</span>
+            <strong>3D 높이맵 뷰어 엔진 내재화</strong>
+            <p>외주 개발 3D 뷰어 SDK의 코드 분석·검증과 렌더링·스레드 안정성 개선</p>
+            <span class="project-stack">C++(MFC) · OpenGL · C# · P/Invoke</span>
+          </button>
+
+          <button class="project-card" data-project="vision-toolkit">
+            <span class="project-type">CURRENT WORK · 카이스</span>
+            <strong>KAIS Vision Toolkit 개발</strong>
+            <p>ROI별로 검사 툴을 적용하고 결과와 처리 시간을 확인하는 비전 검사 툴킷</p>
+            <span class="project-stack">C# · WPF · MVVM · Git</span>
           </button>
 
           <button class="project-card" data-project="oct-viewer">
-            <span class="project-type">CURRENT WORK</span>
-            <strong>OCT 검사 Viewer 자체 개발</strong>
-            <p>OCT 검사 영상을 확인·판단하는 운영 프로그램의 UI 설계·구현과 예외 처리 전담</p>
+            <span class="project-type">CURRENT WORK · 카이스</span>
+            <strong>OCT Viewer 개발</strong>
+            <p>OCT 검사 영상을 확인·판단하는 사내 Viewer의 기획·디자인·구현</p>
             <span class="project-stack">C# · WPF · Visual Studio · Git</span>
           </button>
 
           <button class="project-card" data-project="work-history">
-            <span class="project-type">WORK EXPERIENCE</span>
-            <strong>머신비전 검사 SW 운영 화면 및 결과 분석</strong>
-            <p>검사 결과 확인 화면 개발, 판정 데이터 비교, 오검출·미검출 정리와 자동화 경험</p>
-            <span class="project-stack">MFC · C++ · HALCON · Excel VBA</span>
+            <span class="project-type">WORK EXPERIENCE · 스카이비전</span>
+            <strong>머신비전 검사 SW 운영 화면 및 판정 분석</strong>
+            <p>검사 결과 확인 화면 개발, 오검출·미검출 분석, 결과 정리 자동화, HALCON 전처리 비교</p>
+            <span class="project-stack">MFC · C++ · OpenCV · HALCON · Excel VBA</span>
           </button>
         </div>
 
@@ -390,13 +449,17 @@
           <article class="project-detail active" id="vision-inspection">
             <div class="detail-hero">
               <div>
-                <p class="eyebrow">Production Vision Inspection</p>
-                <h3>입력 안정화, 이상 영역 해석, 운영 임계값 조정, API/MFC 연동까지 한 흐름으로 보여주는 메인 프로젝트</h3>
+                <p class="eyebrow">Personal Project</p>
+                <h3>서버-클라이언트 연동 AI 비전 검사 시스템</h3>
                 <p>
-                  이 프로젝트는 제조 검사 이미지를 바로 분류하는 데서 끝나지 않고, ROI 기준선 구축, 전처리 비교,
-                  운영 임계값 재설정, FP/FN 사례 확인, drift monitoring, FastAPI 응답 구조, MFC 데모 클라이언트까지
-                  실제 검사 소프트웨어 흐름에 가깝게 정리한 포트폴리오입니다.
+                  공개 데이터셋(VisA pcb4, cashew)으로 전처리 비교, 운영 임계값 설정, 추론 서버, 클라이언트 연동까지
+                  비전 검사 시스템의 전체 흐름을 설계·구현했습니다.
                 </p>
+                <div class="work-meta">
+                  <span>기간 · 2025.11 ~ 2026.03</span>
+                  <span>개인 프로젝트 · 기여도 100%</span>
+                  <span>Python, OpenCV, FastAPI, C++, MFC</span>
+                </div>
                 <div class="chip-row">
                   <span class="chip">Dataset · VisA (pcb4 / cashew)</span>
                   <span class="chip">Core · ROI + Anomaly Detection</span>
@@ -406,22 +469,24 @@
               </div>
             </div>
 
-            <div class="summary-grid">
-              <div class="summary-card">
-                <h4>프로젝트 목적</h4>
-                <p>입력 이미지 편차를 줄이고, anomaly score·heatmap·overlay를 통해 결과를 해석 가능하게 만들며, 실제 운영에 가까운 임계값 정책을 정리하는 데 초점을 맞췄습니다.</p>
+            <div class="work-grid">
+              <div class="work-card">
+                <h4>담당 업무</h4>
+                <ul class="bullet-list">
+                  <li>이미지 수신, 전처리, 판정, JSON 응답을 처리하는 FastAPI 추론 서버 구현</li>
+                  <li>MFC/C++ 클라이언트에서 이미지를 전송하고 판정 결과를 화면에 표시하도록 연동</li>
+                  <li>ROI 추출, CLAHE, 필터 조합을 비교해 제품별 전처리 최적화</li>
+                  <li>검증 데이터를 기준으로 운영 임계값을 F1 최적에서 Recall 우선으로 조정</li>
+                  <li>점수 분포, 밝기·경사 통계, 이상 판정 비율에 따른 3단계 드리프트 감지 기준을 설계하고 모니터링·재학습 트리거의 기본 구조 구현</li>
+                </ul>
               </div>
-              <div class="summary-card">
-                <h4>보여주려는 역량</h4>
-                <p>영상 전처리 설계, 결과 해석, FP/FN 분석, 운영 기준 조정, API와 UI 연결까지 하나의 제품 흐름처럼 설명하는 역량을 강조했습니다.</p>
-              </div>
-              <div class="summary-card">
-                <h4>핵심 산출물</h4>
-                <p>ROI 결과 이미지, CLAHE 비교 이미지, 정량 비교표, 대표 FP/FN 사례, 운영 임계값 표, API 응답 스키마, MFC 데모 화면을 한 페이지에 연결했습니다.</p>
-              </div>
-              <div class="summary-card">
-                <h4>지원 직무 연결</h4>
-                <p>영상처리·비전 검사 SW·Vision AI 직무에서 요구하는 입력 전처리, 판정 기준 검토, 시각화, 응용 소프트웨어 연동 경험으로 이어지도록 구성했습니다.</p>
+              <div class="work-card">
+                <h4>주요 성과</h4>
+                <ul class="bullet-list">
+                  <li><strong>pcb4 Recall 0.75 → 0.90</strong>, 미검출 25건 → 10건으로 감소</li>
+                  <li>cashew Recall 0.94, AUROC 약 0.97 달성</li>
+                  <li>제품별로 전처리 효과가 다름을 실험으로 확인하고 최적 조합 선정 (pcb4: CLAHE+Median3, cashew: ROI-only+Median5)</li>
+                </ul>
               </div>
             </div>
 
@@ -912,52 +977,108 @@
             </section>
           </article>
 
-          <article class="project-detail" id="oct-viewer">
+          <article class="project-detail" id="viewer-3d">
             <div class="detail-hero">
               <div>
                 <p class="eyebrow">Current Work · 카이스</p>
-                <h3>C# WPF 기반 OCT 검사 Viewer 사내 자체 개발</h3>
-                <p>
-                  OCT 검사 영상을 확인하고 판단하기 위한 운영 프로그램을 사내에서 자체 개발하고 있습니다.
-                  화면 UI 디자인부터 C# WPF 기반 구현, 프로그램 전반의 예외 처리를 전담하고 있으며,
-                  향후 생산 라인 인라인 검사용 SW로 확장하기 위해 기능을 검토하고 있습니다.
-                </p>
+                <h3>3D 높이맵 뷰어 엔진 내재화 및 품질 개선</h3>
+                <p>외주 개발한 3D 측정 데이터 뷰어 SDK를 자체적으로 수정·유지보수할 수 있도록 분석·검증·개선하는 프로젝트입니다.</p>
                 <div class="work-meta">
-                  <span>기간 · 2026.06 ~ 진행 중</span>
-                  <span>부서 · 개발1팀</span>
-                  <span>역할 · SW 개발 (UI 설계·구현, 예외 처리 전담)</span>
+                  <span>기간 · 2026.11 ~ 진행 중</span>
+                  <span>C++(MFC), OpenGL, C#(.NET Framework 4.7.2, WinForms), P/Invoke, Git</span>
                 </div>
               </div>
             </div>
 
             <div class="work-grid">
               <div class="work-card">
-                <h4>주요 업무</h4>
+                <h4>담당 업무</h4>
                 <ul class="bullet-list">
-                  <li>화면 UI 디자인 및 C# WPF 기반 UI/UX 설계·구현</li>
-                  <li>검사 영상 표시·조회 등 Viewer 핵심 기능 개발</li>
-                  <li>프로그램 전반의 예외 처리 설계·구현 전담</li>
-                  <li>Git 기반 소스 형상관리</li>
-                  <li>외주 개발 3D Viewer 코드 리뷰 및 기술 조사·문서 작성</li>
+                  <li>약 2만 줄 규모의 C++ 렌더링 엔진과 C# 래퍼의 구조, 호출 흐름, 빌드 조건을 분석해 유지보수 기준 문서 작성</li>
+                  <li>렌더링, ROI, 단면, 등고선, 파일 입출력의 차수별 변경점과 요구사항 충족 여부를 코드 수준에서 검증</li>
+                  <li>메쉬 표시 제어 및 격자 간격 설정 API 추가</li>
+                  <li>외주 납품본과 자체 수정분을 Git 브랜치로 분리하고 병합</li>
                 </ul>
               </div>
               <div class="work-card">
-                <h4>진행 및 확장 방향</h4>
+                <h4>주요 성과</h4>
                 <ul class="bullet-list">
-                  <li>생산 라인 인라인 검사용 SW로 확장하기 위한 기능 검토</li>
-                  <li>AI 담당자와 협업하여 기존 비전 검사에 AI 검사 접목 준비</li>
+                  <li>크기가 같은 데이터는 높이 관련 버퍼만 갱신하도록 바꿔 <strong>정점당 GPU 업로드량을 약 44% 절감</strong> (72B → 40B, 설계 기준)</li>
+                  <li>모델 생성 API의 입력 검증을 보강하고, 렌더 스레드와의 동시 접근 문제를 락 구간 재설계로 수정</li>
+                  <li>줌아웃 시 모델이 사라지는 원근 투영 오류 수정</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-detail" id="vision-toolkit">
+            <div class="detail-hero">
+              <div>
+                <p class="eyebrow">Current Work · 카이스</p>
+                <h3>KAIS Vision Toolkit 개발</h3>
+                <p>PCB 등 제품 이미지의 ROI별로 이진화·블롭 등 검사 툴을 적용하고 결과와 처리 시간을 확인하는 단일 이미지 비전 검사 툴킷입니다.</p>
+                <div class="work-meta">
+                  <span>기간 · 2026.12 ~ 진행 중</span>
+                  <span>C#, WPF, .NET Framework 4.8.1, MVVM(CommunityToolkit.Mvvm), Microsoft.Xaml.Behaviors, Git</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-grid">
+              <div class="work-card">
+                <h4>담당 업무</h4>
+                <ul class="bullet-list">
+                  <li><strong>아키텍처 설계:</strong> 실행 앱, UI 구성요소 라이브러리, 공통 MVVM 라이브러리의 3개 프로젝트로 분리하고 참조 방향을 단방향으로 유지</li>
+                  <li><strong>공통 기반 구현:</strong> 속성 변경 알림, 리소스 해제, UI 스레드 헬퍼, 동기·비동기 초기화를 제공하는 <code>ViewModelBase</code>를 구현하고 View 로드·언로드와 생명주기를 연동</li>
+                  <li><strong>화면·기능 구현:</strong> 메인 레이아웃과 커스텀 컨트롤, 검사 툴 추가·삭제, 선택한 툴의 속성 화면 전환, 파일 잠금 없는 이미지 로딩 구현</li>
+                  <li><strong>UI/UX 설계:</strong> 요구사항을 정리하고 여러 시안을 비교해 최종안을 확정. ROI 오버레이, 파라미터 창, 내비게이터, 알림 체계의 크기·색상·동작 규칙을 명세로 문서화</li>
+                  <li><strong>테스트 리포트 설계:</strong> 실행 기록을 최대 20건 보관하고 툴별 처리 시간을 간트형 막대로 보여주는 화면 설계</li>
+                </ul>
+              </div>
+              <div class="work-card">
+                <h4>주요 성과</h4>
+                <ul class="bullet-list">
+                  <li>재사용 가능한 MVVM 기반 라이브러리를 구축해 View와 ViewModel의 생명주기 관리를 일원화</li>
+                  <li>기존 소스 전체를 분석해 MVVM 기반 구조 개선 계획 수립</li>
+                  <li>검사 툴 구성, 파라미터 조정, 결과 확인을 한 화면에서 처리하는 사용 흐름 설계</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-detail" id="oct-viewer">
+            <div class="detail-hero">
+              <div>
+                <p class="eyebrow">Current Work · 카이스</p>
+                <h3>OCT Viewer 개발</h3>
+                <p>OCT 검사 영상을 확인·판단하는 사내 Viewer로, 향후 생산 라인 인라인 검사용 SW로 확장하는 것이 목표입니다.</p>
+                <div class="work-meta">
+                  <span>카이스 재직 중 수행</span>
+                  <span>C#, WPF, Visual Studio, Git</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-grid">
+              <div class="work-card">
+                <h4>담당 업무</h4>
+                <ul class="bullet-list">
+                  <li>사용자 업무 흐름을 바탕으로 화면 구성과 메뉴 구조를 기획하고 레이아웃과 컨트롤 배치를 디자인</li>
+                  <li>검사 영상 표시·조회 등 Viewer 핵심 기능 구현</li>
+                  <li>프로그램 전반의 예외 처리 설계·구현</li>
+                  <li>인라인 검사 SW 확장에 필요한 기능 검토</li>
+                </ul>
+              </div>
+              <div class="work-card">
+                <h4>주요 성과</h4>
+                <ul class="bullet-list">
+                  <li>OCT 검사 영상을 한 화면에서 확인할 수 있는 Viewer 구축</li>
+                  <li>프로그램 전반에 예외 처리를 적용해 안정성 확보</li>
                 </ul>
               </div>
               <div class="work-card">
                 <h4>일하는 방식</h4>
-                <p>
-                  예외 상황을 먼저 재현하고 기록한 뒤 수정하는 방식으로 작업하고 있습니다.
-                  어떤 입력과 상황에서 문제가 생기는지 정리해 두어, 같은 문제가 반복되지 않도록 하고 있습니다.
-                </p>
-              </div>
-              <div class="work-card">
-                <h4>사용 기술</h4>
-                <p>C#, WPF, Visual Studio, Git</p>
+                <p>예외 상황을 먼저 재현하고 기록한 뒤 수정하는 방식으로 작업하고 있습니다. 어떤 입력과 상황에서 문제가 생기는지 정리해 두어, 같은 문제가 반복되지 않도록 하고 있습니다.</p>
               </div>
             </div>
           </article>
@@ -965,54 +1086,95 @@
           <article class="project-detail" id="work-history">
             <div class="detail-hero">
               <div>
-                <p class="eyebrow">Work Experience</p>
-                <h3>머신비전 검사 프로그램 운영 화면 개발과 판정 결과 분석 경험</h3>
+                <p class="eyebrow">Work Experience · ㈜스카이비전</p>
+                <h3>머신비전 검사 SW 운영 화면 개발과 판정 결과 분석</h3>
                 <p>
-                  이전 회사에서는 MFC/C++ 기반 머신비전 검사 소프트웨어의 UI 개발과 유지보수,
-                  검사 결과 확인 기능 구현, 판정 데이터 비교, 오검출·미검출 분석, 결과 정리와 문서화를 담당했습니다.
-                  이 경험이 현재 포트폴리오의 운영 관점과 연결됩니다.
+                  디스플레이 머신비전 검사 SW의 운영 화면을 개발·유지보수했습니다. 검사 알고리즘의 출력 결과와 판정 데이터를 분석해
+                  판정 기준 검토를 지원했고, 베트남 고객사 현장에서 SW 지원도 수행했습니다 (2023.11.20 ~ 12.02).
                 </p>
                 <div class="work-meta">
-                  <span>부서 · 개발팀</span>
-                  <span>직무 · MFC / C++ 기반 머신비전 검사 SW 엔지니어</span>
+                  <span>기간 · 2023.08 ~ 2025.10 (2년 3개월)</span>
+                  <span>소속 · 개발팀 사원</span>
+                  <span>직무 · MFC/C++ 기반 머신비전 검사 SW 엔지니어</span>
                 </div>
               </div>
             </div>
 
-            <div class="work-grid">
+            <section class="detail-section">
+              <span class="section-kicker">Project 01</span>
+              <h4>머신비전 검사 프로그램 UI 개발 및 운영 기능 개선</h4>
+              <p class="detail-copy">MFC, C++, Visual Studio, OpenCV</p>
+              <div class="work-grid">
               <div class="work-card">
-                <h4>주요 업무</h4>
+                <h4>담당 업무</h4>
                 <ul class="bullet-list">
-                  <li>MFC/C++ 기반 머신비전 검사 프로그램 UI 개발 및 유지보수</li>
-                  <li>검사 결과 확인 화면, 이미지 뷰어, 파일 조회 기능 등 운영 기능 구현</li>
-                  <li>검사 알고리즘 출력 결과 및 판정 데이터 확인·분석</li>
-                  <li>분류 조건 및 판정 기준 변경 전후 결과 비교</li>
-                  <li>오검출·미검출 사례 정리 및 결과 패턴 분석</li>
-                  <li>검사 결과 데이터 정리, 문서화 및 내부 공유 자료 작성 지원</li>
+                  <li>검사 결과 확인 화면, 이미지 뷰어, 파일 조회 등 운영 기능 개발</li>
+                  <li>사용자 요청에 따른 기능 수정, 예외 처리, 디버깅</li>
                 </ul>
               </div>
               <div class="work-card">
-                <h4>주요 기여</h4>
+                <h4>주요 성과</h4>
                 <ul class="bullet-list">
-                  <li>검사 결과 확인에 필요한 UI 기능을 개선해 운영자의 확인 편의성과 업무 효율 향상에 기여</li>
-                  <li>조건 변경 전후 결과를 비교·정리해 판정 기준 검토 및 결과 해석 지원</li>
-                  <li>오검출·미검출 사례를 유형별로 정리해 개선 논의와 내부 공유 자료로 활용</li>
-                  <li>결과 데이터 정리 방식을 체계화해 내부 대응 및 검토 효율 향상에 기여</li>
-                  <li>Excel VBA로 반복적인 결과 비교와 정리 업무를 자동화</li>
+                  <li>결과 이미지와 판정 데이터를 한 화면에서 확인할 수 있는 UI를 구현해 운영자의 확인 편의성 향상</li>
+                  <li>파일 조회 기능을 개선하고 운영 중 발생한 기능 이슈를 수정해 안정적인 사용 환경 유지</li>
+                </ul>
+              </div>
+              </div>
+            </section>
+
+            <section class="detail-section">
+              <span class="section-kicker">Project 02</span>
+              <h4>판정 데이터 분석 및 결과 정리 자동화</h4>
+              <p class="detail-copy">Excel VBA</p>
+              <div class="work-grid">
+              <div class="work-card">
+                <h4>담당 업무</h4>
+                <ul class="bullet-list">
+                  <li>분류 조건과 판정 기준 변경 전후의 결과 비교</li>
+                  <li>양품·불량 이미지와 판정 데이터를 함께 확인하며 오검출·미검출 사례를 유형별로 분석·문서화</li>
+                  <li>결과 비교·정리 업무를 Excel VBA로 자동화</li>
                 </ul>
               </div>
               <div class="work-card">
-                <h4>이 경험으로 배운 점</h4>
-                <p>
-                  프로그램이 동작하는 것만으로는 충분하지 않고, 운영자가 어떤 정보를 먼저 봐야 하는지,
-                  이미지 특성과 품질 수준에 따라 어떤 기준을 세워야 하는지,
-                  그리고 결과를 다시 검토할 수 있게 어떻게 정리해야 하는지가 중요하다는 점을 배웠습니다.
-                </p>
+                <h4>주요 성과</h4>
+                <ul class="bullet-list">
+                  <li>유형별 사례 자료로 반복 문제의 원인을 좁히고 판정 기준 개선 논의의 근거로 활용</li>
+                  <li>반복적인 결과 비교·정리의 수작업 부담 감소</li>
+                </ul>
+              </div>
+              </div>
+            </section>
+
+            <section class="detail-section">
+              <span class="section-kicker">Project 03</span>
+              <h4>HALCON 기반 색상 영역 분류 및 전처리 비교</h4>
+              <p class="detail-copy">HALCON</p>
+              <div class="work-grid">
+              <div class="work-card">
+                <h4>담당 업무</h4>
+                <ul class="bullet-list">
+                  <li>RGB 채널을 분해해 색상별 threshold 조건을 적용하고, 연결 성분 분석과 면적 필터링으로 유효 영역 선별</li>
+                  <li>opening·closing 등 morphology 처리로 노이즈 제거 및 영역 형상 보정</li>
+                  <li>원본, mean filtering, gaussian filtering 적용 결과 비교</li>
+                </ul>
               </div>
               <div class="work-card">
-                <h4>사용 기술</h4>
-                <p>MFC, C++, Visual Studio, OpenCV, HALCON, Excel VBA</p>
+                <h4>주요 성과</h4>
+                <ul class="bullet-list">
+                  <li>색상별 영역 분류 로직을 직접 구성하고 전처리 방식별 결과를 비교하는 검증 흐름 정리</li>
+                  <li>threshold에 면적 필터링과 morphology 후처리를 더해 보다 안정적인 분류 조건 확인</li>
+                </ul>
               </div>
+              </div>
+            </section>
+
+            <div class="note-box">
+              <p>
+                <strong>이 경험으로 배운 점</strong><br />
+                프로그램이 동작하는 것만으로는 충분하지 않고, 운영자가 어떤 정보를 먼저 봐야 하는지,
+                이미지 특성과 품질 수준에 따라 어떤 기준을 세워야 하는지,
+                그리고 결과를 다시 검토할 수 있게 어떻게 정리해야 하는지가 중요하다는 점을 배웠습니다.
+              </p>
             </div>
           </article>
         </div>
